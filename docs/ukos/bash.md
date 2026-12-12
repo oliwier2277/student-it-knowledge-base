@@ -13,7 +13,7 @@
 | touch | `touch bash.md` | Tworzy pusty plik lub aktualizuje jego czas modyfikacji. |
 | cp | `cp bash.md bash-backup.md` | Kopiuje plik. Opcja -r pozwala kopiować katalogi. |
 | mv | `mv bash-backup.md archive.md` | Przenosi plik lub zmienia jego nazwę. |
-| rm | `rm archive.md` | Usuwa plik. |
+| rm | `rm archive.md` | Usuwa plik bez przenoszenia do kosza. |
 | cat | `cat bash.md` | Wyświetla zawartość pliku. |
 | clear | `clear` | Czyści ekran terminala bez usuwania historii. |
 
