@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PRG1 – .NET CLI</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>PRG1 – .NET CLI Cheatsheet</h1>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Programowanie w C#</h2>
+            <p>.NET CLI pozwala tworzyć, kompilować i uruchamiać projekty.</p>
+
+            <p class="info-note">
+                Przed rozpoczęciem sprawdź, czy masz zainstalowane .NET SDK.
+            </p>
+        </section>
+
+        <section>
+            <h2>Podstawowe polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Polecenia .NET CLI</caption>
+                    <thead>
+                        <tr>
+                            <th>Polecenie</th>
+                            <th>Przykład</th>
+                            <th>Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>version</td><td><code>dotnet --version</code></td><td>Sprawdza wersję SDK.</td></tr>
+                        <tr><td>list-sdks</td><td><code>dotnet --list-sdks</code></td><td>Wyświetla dostępne SDK.</td></tr>
+                        <tr><td>new list</td><td><code>dotnet new list</code></td><td>Pokazuje szablony.</td></tr>
+                        <tr><td>new console</td><td><code>dotnet new console</code></td><td>Tworzy aplikację konsolową.</td></tr>
+                        <tr><td>new console -n</td><td><code>dotnet new console -n MyApp</code></td><td>Tworzy nazwany projekt.</td></tr>
+                        <tr><td>restore</td><td><code>dotnet restore</code></td><td>Pobiera zależności.</td></tr>
+                        <tr><td>build</td><td><code>dotnet build</code></td><td>Kompiluje projekt.</td></tr>
+                        <tr><td>run</td><td><code>dotnet run</code></td><td>Uruchamia program.</td></tr>
+                        <tr><td>clean</td><td><code>dotnet clean</code></td><td>Usuwa wyniki kompilacji.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tworzenie aplikacji</h2>
+
+            <pre><code>dotnet new console -n MyApp
+cd MyApp
+dotnet restore
+dotnet build
+dotnet run</code></pre>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+            <p><a href="../docs/prg1/dotnet-cli.md">Oryginalna ściąga Markdown</a></p>
+            <p><a href="https://learn.microsoft.com/en-us/dotnet/core/tools/">Oficjalna dokumentacja .NET CLI</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base – projekt edukacyjny.</p>
+    </footer>
+
+</body>
+</html>
