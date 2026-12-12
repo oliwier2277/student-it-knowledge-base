@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WARP – Git</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>WARP – Git Cheatsheet</h1>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Git i GitHub</h2>
+            <p>Git umożliwia kontrolowanie historii zmian w projekcie.</p>
+
+            <p class="info-note">
+                Przed rozpoczęciem pracy zaktualizuj branch main.
+            </p>
+        </section>
+
+        <section>
+            <h2>Podstawowe polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Polecenia Git</caption>
+                    <thead>
+                        <tr>
+                            <th>Polecenie</th>
+                            <th>Przykład</th>
+                            <th>Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>clone</td><td><code>git clone URL</code></td><td>Pobiera repozytorium.</td></tr>
+                        <tr><td>status</td><td><code>git status</code></td><td>Sprawdza stan projektu.</td></tr>
+                        <tr><td>add</td><td><code>git add .</code></td><td>Przygotowuje zmiany.</td></tr>
+                        <tr><td>commit</td><td><code>git commit -m "Update"</code></td><td>Zapisuje zmiany.</td></tr>
+                        <tr><td>push</td><td><code>git push</code></td><td>Wysyła commity.</td></tr>
+                        <tr><td>pull</td><td><code>git pull --ff-only origin main</code></td><td>Aktualizuje gałąź bez dodatkowego merge commita.</td></tr>
+                        <tr><td>fetch</td><td><code>git fetch origin</code></td><td>Pobiera informacje o zmianach.</td></tr>
+                        <tr><td>branch</td><td><code>git branch</code></td><td>Wyświetla gałęzie.</td></tr>
+                        <tr><td>switch</td><td><code>git switch main</code></td><td>Przełącza gałąź.</td></tr>
+                        <tr><td>log</td><td><code>git log --oneline -5</code></td><td>Pokazuje historię commitów.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Jak pracować z Git?</h2>
+
+            <ol>
+                <li>Zaktualizuj main.</li>
+                <li>Utwórz nowy branch.</li>
+                <li>Wprowadź zmiany.</li>
+                <li>Wykonaj commit.</li>
+                <li>Wyślij zmiany przez push.</li>
+                <li>Utwórz Pull Request.</li>
+            </ol>
+
+            <pre><code>git switch main
+git pull --ff-only origin main
+git switch -c feature/test
+git add .
+git commit -m "Update"
+git push -u origin feature/test</code></pre>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+            <p><a href="../docs/warp/git.md">Oryginalna ściąga Markdown</a></p>
+            <p><a href="https://git-scm.com/docs">Oficjalna dokumentacja Git</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base – projekt edukacyjny.</p>
+    </footer>
+
+</body>
+</html>
