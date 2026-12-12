@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UKOS – Bash</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>UKOS – Bash Cheatsheet</h1>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="bash.html">Bash</a>
+            <a href="git.html">Git</a>
+            <a href="dotnet-cli.html">.NET CLI</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Terminal Bash</h2>
+            <p>Bash pozwala wykonywać polecenia i zarządzać plikami.</p>
+
+            <h3>Zasady bezpiecznej pracy</h3>
+
+            <ul class="topic-list">
+                <li>Sprawdzaj aktualny katalog.</li>
+                <li>Uważnie wpisuj nazwy plików.</li>
+                <li>Sprawdzaj polecenia przed wykonaniem.</li>
+            </ul>
+
+            <p class="info-note">
+                <strong>Uwaga:</strong> rm usuwa pliki bez kosza.
+            </p>
+        </section>
+
+        <section>
+            <h2>Polecenia</h2>
+
+            <div class="table-scroll">
+                <table class="command-table">
+                    <caption>Podstawowe polecenia Bash</caption>
+                    <thead>
+                        <tr>
+                            <th>Polecenie</th>
+                            <th>Przykład</th>
+                            <th>Opis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>pwd</td><td><code>pwd</code></td><td>Aktualna ścieżka.</td></tr>
+                        <tr><td>ls</td><td><code>ls -la</code></td><td>Lista plików, także ukrytych.</td></tr>
+                        <tr><td>cd</td><td><code>cd ..</code></td><td>Zmiana katalogu.</td></tr>
+                        <tr><td>mkdir</td><td><code>mkdir -p test</code></td><td>Tworzenie katalogów.</td></tr>
+                        <tr><td>touch</td><td><code>touch plik.txt</code></td><td>Tworzenie pliku lub zmiana czasu modyfikacji.</td></tr>
+                        <tr><td>cp</td><td><code>cp a.txt b.txt</code></td><td>Kopiowanie pliku.</td></tr>
+                        <tr><td>mv</td><td><code>mv a.txt c.txt</code></td><td>Zmiana nazwy lub przenoszenie.</td></tr>
+                        <tr><td>rm</td><td><code>rm c.txt</code></td><td>Usuwanie pliku.</td></tr>
+                        <tr><td>cat</td><td><code>cat plik.txt</code></td><td>Wyświetlanie zawartości.</td></tr>
+                        <tr><td>clear</td><td><code>clear</code></td><td>Czyszczenie ekranu.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Dokumentacja</h2>
+            <p><a href="../docs/ukos/bash.md">Oryginalna ściąga Markdown</a></p>
+            <p><a href="https://www.gnu.org/software/bash/manual/">GNU Bash Manual</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student IT Knowledge Base – projekt edukacyjny.</p>
+    </footer>
+
+</body>
+</html>
